@@ -461,74 +461,40 @@
   </div>
 
   <script>
-    const CONFIG = {
-      // ==========================================
-      // 1. PROFILE DETAILS
-      // Set your basic information here.
-      // ==========================================
-      username: "Your Name",
-      bio: "Designer & developer crafting digital experiences. Based in Los Angeles.",
-      avatarUrl: "https://i.pravatar.cc/512?img=68",
+   const CONFIG = {
+  username: "Perz",
+  bio: "Write your bio here.",
+  avatarUrl: "https://i.pravatar.cc/512?img=68",
 
-      // ==========================================
-      // 2. DESIGN & APPEARANCE
-      // Customize how your page looks.
-      // ==========================================
-      scale: 1.2,                 // Overall size of the card (1 is default, 1.2 is larger)
-      alignment: "left",          // Align card text: "left", "center", or "right"
-      background: "dynamic",      // Background style: "dynamic", "static", or "custom"
-      backgroundUrl: "",          // If background is "custom", put the direct image URL here
+  scale: 1.1,
+  alignment: "left",
+  background: "dynamic",
+  backgroundUrl: "",
 
-      // ==========================================
-      // 3. STATUS & BADGES
-      // Add a status indicator or verified checkmark.
-      // ==========================================
-      statusIndicator: "online",  // Valid options: "online", "idle", "dnd", "offline", "sleeping", or "none"
-      enableVerifiedBadge: true,  // Set to true to show a blue verified checkmark next to username
+  statusIndicator: "online",
+  enableVerifiedBadge: false,
 
-      // ==========================================
-      // 4. MUSIC PLAYER
-      // Add background music to your page.
-      // ==========================================
-      musicEnabled: true,           // Set to true to show the music player
-      musicPlayerStyle: "advanced", // Options: "simple" (compact) or "advanced" (with timeline)
-      defaultVolume: 0.1,           // Starting volume (0.0 to 1.0)
-      playlist: [
-        { name: "Broke For Free - Night Owl", url: "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/WFMU/Broke_For_Free/Directionless_EP/Broke_For_Free_-_01_-_Night_Owl.mp3" }
-      ],
+  musicEnabled: true,
+  musicPlayerStyle: "advanced",
+  defaultVolume: 0.1,
+  playlist: [
+    { name: "Fly Me to the Moon (Evangelion 2020)", url: "evangelion-finally.mp3" }
+  ],
+  showGithubBadge: false,
+  enableViewCounter: false,
+  enableTilt: true,
+  enableCustomCursor: false,
+  enableStaggeredEntrance: true,
+  enableAudioVisualizer: false,
+  enableKeyboardShortcuts: true,
+  enableTypingEffect: false,
+  tabTitleIdle: "come back! </3",
+  timezone: "",
 
-      // ==========================================
-      // 5. EFFECTS & EXTRAS
-      // Fun additional features to make your page pop.
-      // ==========================================
-      showGithubBadge: true,          // Show a small GitHub repo link in the bottom right
-      enableViewCounter: true,        // Enable clean visit counter in the top-right of the card
-      enableTilt: true,               // 3D tilt effect when you move your mouse over the card
-      enableCustomCursor: false,      // Smooth geometric trailing cursor
-      enableStaggeredEntrance: true,  // Cool staggered fade-in animation when the page loads
-      enableAudioVisualizer: false,   // Audio reactive background bars (requires musicEnabled to be true)
-      enableKeyboardShortcuts: true,  // Press Space to pause, Left/Right arrows to skip tracks
-      enableTypingEffect: false,      // Typewriter animation for your bio text
-      tabTitleIdle: "come back! </3", // Message shown on the browser tab when the user switches tabs (empty to disable)
-      timezone: "America/Los_Angeles",// Show your local time. Examples: "America/New_York", "Europe/London" (leave empty to disable)
-
-      // ==========================================
-      // 6. SOCIAL LINKS
-      // Add your links below. Leave the string empty ("") to hide the button.
-      // For Crypto/CashApp, use "copy:YOUR_ADDRESS" to make it copy to clipboard when clicked!
-      // ==========================================
-      links: {
-        discord: "https://discord.com",
-        github: "https://github.com",
-        spotify: "https://open.spotify.com",
-        twitter: "https://twitter.com",
-        instagram: "https://instagram.com",
-        youtube: "https://youtube.com",
-        bitcoin: "copy:bc1qexampleaddress123456789",
-        email: "mailto:hello@example.com",
-        website: "https://example.com"
-      }
-    };
+  links: {
+    discord: "https://discord.com/users/1383646632700280953"
+  }
+};
 
     const ICONS = {
       views: `<svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>`,
