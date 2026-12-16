@@ -764,6 +764,9 @@
         let isMuted = false;
         let previousVolume = 1;
         audio.volume = CONFIG.defaultVolume !== undefined ? CONFIG.defaultVolume : 1;
+        audio.addEventListener('loadedmetadata', () => {
+  if (CONFIG.startTime) audio.currentTime = CONFIG.startTime;
+});
 
         const loadTrack = (index) => {
           currentIndex = index;
